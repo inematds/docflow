@@ -284,7 +284,7 @@ def cmd_montar(t, d):
 # ---------------------------------------------------------------- 5. publicar
 MOTORES = {
     'agnes': ['Imagens: Agnes AI (agnes-image-2.1-flash), por API',
-              'Vídeo de cada cena: Agnes AI (agnes-video-v2.0, imagem → vídeo), por API'],
+              'Vídeo de cada cena: Agnes AI (agnes-video-2.5-flash, imagem → vídeo), por API'],
     'flow': ['Imagens e vídeos: Google Flow (agente), automatizado no navegador'],
     'reais': ['Imagens: mapas, satélite e fotos reais (créditos abaixo), sem IA',
               'Gráficos: matplotlib, com os dados das fontes citadas'],

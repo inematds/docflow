@@ -38,7 +38,7 @@ Versión: **0.7.0**
 |---|---|---|---|
 | Preguntas, guion y prompts (el "GPT flow") | Codex, con la suscripción | Codex, con la suscripción | Codex, con la suscripción |
 | Imágenes | Agente de Flow (Nano Banana) | Agnes `agnes-image-2.1-flash` (US$ 0) o Nano Banana vía Kie | flux2-klein |
-| Video por escena | Agente de Flow (Omni/Veo) | Agnes `agnes-video-v2.0`, imagen→video, o Veo/Kling vía Kie | LTX local o imagen con movimiento (pixflow) |
+| Video por escena | Agente de Flow (Omni/Veo) | Agnes `agnes-video-2.5-flash`, imagen→video, o Veo/Kling vía Kie | LTX local o imagen con movimiento (pixflow) |
 | Voz | AI Studio TTS desde el navegador | Gemini TTS (API) o inemavox | inemavox |
 | Música | Flow Music desde el navegador | biblioteca/dlp de inemavox | biblioteca/dlp de inemavox |
 | Montaje (el lugar de CapCut) | ffmpeg automático | ffmpeg automático | ffmpeg automático |
