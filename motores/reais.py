@@ -96,7 +96,7 @@ def grafico(g, saida, segundos, W, H):
     except Exception:
         pass
     rot, val = g['rotulos'], [float(v) for v in g['valores']]
-    destaque = g.get('destaque_cor', '#f0e805')
+    destaque = g.get('destaque_cor', '#FACC15')
     fig, ax = plt.subplots(figsize=(W / 100, H / 100), dpi=100)
     fig.patch.set_facecolor('#0d1117'); ax.set_facecolor('#0d1117')
     for s in ('top', 'right'):
@@ -128,10 +128,10 @@ def grafico(g, saida, segundos, W, H):
     n_frames = int(segundos * FPS)
     cresce = max(1, int(n_frames * 0.7))
     tipo = g.get('tipo', 'linha')
-    barras = ax.bar(xs, [0] * len(val), color='#e2a23b') if tipo == 'barras' else None
+    barras = ax.bar(xs, [0] * len(val), color='#FACC15') if tipo == 'barras' else None
     if barras is not None and g.get('realce') is not None:
         barras[g['realce']].set_color(destaque)
-    linha, = ax.plot([], [], color='#e2a23b', lw=4) if tipo == 'linha' else (None,)
+    linha, = ax.plot([], [], color='#FACC15', lw=4) if tipo == 'linha' else (None,)
     ponto = ax.scatter([], [], s=140, color=destaque, zorder=5)
     rotulo = ax.text(0, 0, '', color=destaque, fontsize=22, ha='center')
     fmt = g.get('formato', '{:.1f}')
@@ -214,7 +214,7 @@ def mapa(g, saida, segundos, W, H):
     ax.imshow(np.asarray(img), extent=[w0, e0, s0, n0], aspect='auto', interpolation='bilinear')
     escuro = ax.imshow([[0]], extent=[w0, e0, s0, n0], aspect='auto', cmap='gray', alpha=0.18, vmin=0, vmax=1)
     escuro.set_zorder(1)
-    cor = '#f0e805'
+    cor = '#FACC15'
     rota = g.get('rota') or []
     lr, = ax.plot([], [], color=cor, lw=4, zorder=3, solid_capstyle='round')
     lr.set_path_effects(_contorno(8))
@@ -232,7 +232,7 @@ def mapa(g, saida, segundos, W, H):
         sub.set_path_effects(_contorno(4))
         pts.append((anel, ponto, nome, sub))
     fig.text(0.04, 0.9, g['titulo'].upper(), color='black', fontsize=H / 30,
-             bbox=dict(facecolor='#E2A23B', edgecolor='none', pad=8))
+             bbox=dict(facecolor='#FACC15', edgecolor='none', pad=8))
     if g.get('subtitulo'):
         fig.text(0.04, 0.84, g['subtitulo'], color='white', fontsize=H / 44).set_path_effects(_contorno(4))
     fig.text(0.975, 0.03, g.get('credito_mapa', f'Mapa: {g["fonte"]}'), color='white', alpha=0.85,
@@ -292,9 +292,9 @@ def lista(g, saida, segundos, W, H):
         ax.imshow(np.asarray(im), extent=[0, 1, 0, 1], aspect='auto')
     else:
         fig.patch.set_facecolor('#0d1117')
-    cor = '#f0e805'
+    cor = '#FACC15'
     ax.text(0.06, 0.86, g['titulo'].upper(), color='black', fontsize=H / 22, va='center',
-            bbox=dict(facecolor='#E2A23B', edgecolor='none', pad=10))
+            bbox=dict(facecolor='#FACC15', edgecolor='none', pad=10))
     linhas = [_linha(x) for x in g['linhas']]
     passo = min(0.115, 0.66 / max(1, len(linhas)))
     objs = []

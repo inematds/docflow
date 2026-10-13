@@ -64,7 +64,7 @@ if (modo === 'mapa') {
   await pg.screenshot({ path: saida + '-limpo.png' });
   const r = await pg.evaluate(() => {
     const m = document.getElementById('__grifo');
-    m.style.background = '#ffd23f';
+    m.style.background = '#FACC15';
     m.style.color = '#111';
     const rects = [...m.getClientRects()].map((q) => ({ x: q.x, y: q.y, w: q.width, h: q.height }));
     return rects;
