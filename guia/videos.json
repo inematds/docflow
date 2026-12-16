@@ -1,0 +1,45 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "6OzZWiQHHdw",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "ALERTA: El Niño 2026 é o Pacífico mais quente desde 1950 #shorts",
+   "data": "2026-10-08",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "dIFdSzQLht0",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "El Niño 2026: calor, seca e enchentes — como se preparar",
+   "data": "2026-10-07",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "TsVY4UUc5gI",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Egito Antigo em um minuto: do Nilo a Cleópatra",
+   "data": "2026-10-07",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "IE_D18omUjE",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "El Niño 2026 em números: calor, seca, fogo e enchentes",
+   "data": "2026-10-07",
+   "canal": "",
+   "fonte": "auto"
+  }
+ ]
+}
